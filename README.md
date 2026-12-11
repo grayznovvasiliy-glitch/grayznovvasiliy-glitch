@@ -1,9 +1,10 @@
-Hi there! 👋 I'm Vasiliy
+Hi there! 👋 I'm Vasiliy 
 
-Welcome to my GitHub profile.
-• 🔍 Currently: exploring the platform, discovering interesting projects, and learning new tools.
-• 🛠 Approach: pushing buttons to see what happens.
-• 💬 Always open to new ideas.
+ Welcome to my GitHub profile. 
+
+ 🔍 Currently: exploring the platform, discovering interesting projects, and learning new tools. 
+ 🛠 Approach: pushing buttons to see what happens. 
+ 💬 Always open to new ideas.
 
 <!--
 **grayznovvasiliy-glitch/grayznovvasiliy-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
